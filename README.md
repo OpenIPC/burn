@@ -83,22 +83,24 @@ pip install -r requirements.txt
 
 ### HI3516CV300
 
-Download [general
-version](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516cv300-universal.bin)
-of U-Boot.
+Download U-Boot for the camera's flash:
+[NOR](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516cv300-nor.bin)
+or
+[NAND](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516cv300-nand.bin).
 
 ```
-./burn --chip hi3516cv300 --file=u-boot-hi3516cv300-universal.bin --break; screen -L /dev/ttyUSB0 115200
+./burn --chip hi3516cv300 --file=u-boot-hi3516cv300-nor.bin --break; screen -L /dev/ttyUSB0 115200
 ```
 
 ### Hi3516EV300
 
-Download [general
-version](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516ev300-universal.bin)
-of U-Boot.
+Download U-Boot for the camera's flash:
+[NOR](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516ev300-nor.bin)
+or
+[NAND](https://github.com/OpenIPC/firmware/releases/download/latest/u-boot-hi3516ev300-nand.bin).
 
 ```console
-$ ./burn --chip hi3516ev300 --file=u-boot-hi3516ev300-universal.bin --break; screen -L /dev/ttyUSB0 115200
+$ ./burn --chip hi3516ev300 --file=u-boot-hi3516ev300-nor.bin --break; screen -L /dev/ttyUSB0 115200
 ```
 
 ### Unlock flash on gk7205v200 and gk7205v210
